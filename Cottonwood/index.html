@@ -188,19 +188,28 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 12px;
+      align-items: start;
     }
 
-    .gallery figure { margin: 0; }
+    .gallery figure {
+      margin: 0;
+      min-height: 260px;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0d0c0a;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 16px;
+    }
 
     .gallery img {
       display: block;
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      aspect-ratio: 1 / 1;
-      border-radius: 16px;
-      border: 1px solid rgba(255,255,255,.12);
-      background: #0d0c0a;
+      height: auto;
+      max-height: 520px;
+      object-fit: contain;
+      border-radius: 12px;
     }
 
     .product-info {
@@ -246,6 +255,17 @@
     }
 
     .details li { margin: 6px 0; }
+
+    .order-note {
+      margin: 18px 0;
+      padding: 14px 16px;
+      background: rgba(216, 163, 67, .13);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      color: var(--text);
+    }
+
+    .order-note strong { color: var(--accent-2); }
 
     .custom-box {
       margin-top: 26px;
@@ -293,7 +313,7 @@
         <a href="https://flyingbindustries.com/">Home</a>
         <a href="https://flyingbindustries.com/#examples">Examples</a>
         <a href="https://flyingbindustries.com/#faq">FAQ</a>
-        <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Email to Order</a>
+        <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%20/%20number%20of%20coasters%3A%0D%0AOrder%20option%3A%20Single%20coaster%28s%29%20/%20Set%28s%29%20of%204%0D%0ACoaster%20shape%20choice%20REQUIRED%3A%20Round%20/%20Square%20/%20Combination%20of%20both%0D%0AIf%20combination%2C%20please%20list%20how%20many%20round%20and%20how%20many%20square%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Email to Order</a>
       </div>
     </nav>
   </header>
@@ -302,14 +322,14 @@
     <div>
       <p class="eyebrow">Greenfield, Illinois</p>
       <h1>Cottonwood Hunting Camp</h1>
-      <p class="lead">Limited-run Cottonwood Hunting Camp items made by Flying B Industries. Start with the 2026 coaster design, or request a custom Cottonwood item made for your camp, family, group, or event.</p>
+      <p class="lead">Limited-run Cottonwood Hunting Camp items made by Flying B Industries. Start with the 2026 coaster design in round, square, or a combination of both, or request a custom Cottonwood item made for your camp, family, group, or event.</p>
       <div class="button-row">
-        <a class="btn btn-primary" href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Email to Order</a>
+        <a class="btn btn-primary" href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%20/%20number%20of%20coasters%3A%0D%0AOrder%20option%3A%20Single%20coaster%28s%29%20/%20Set%28s%29%20of%204%0D%0ACoaster%20shape%20choice%20REQUIRED%3A%20Round%20/%20Square%20/%20Combination%20of%20both%0D%0AIf%20combination%2C%20please%20list%20how%20many%20round%20and%20how%20many%20square%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Email to Order</a>
         <a class="btn btn-secondary" href="https://flyingbindustries.com/">Custom Orders / Main Page</a>
       </div>
     </div>
     <div class="hero-card">
-      <img src="images/Cottonwood2026Square.jpeg" alt="2026 Cottonwood Hunting Camp rectangular coaster" />
+      <img src="Images/Cottonwood2026Square.jpeg" alt="2026 Cottonwood Hunting Camp rectangular coaster" />
     </div>
   </section>
 
@@ -332,7 +352,7 @@
       <div class="product-info">
         <p class="eyebrow">New for 2026</p>
         <h3>2026 Cottonwood Hunting Camp Coaster</h3>
-        <p class="muted">A custom Cottonwood Hunting Camp coaster featuring the 2026 design with deer, bow-hunting artwork, camp scenery, GF paw detail, and Greenfield, Illinois styling.</p>
+        <p class="muted">A custom Cottonwood Hunting Camp coaster featuring the 2026 design with deer, bow-hunting artwork, camp scenery, GF paw detail, and Greenfield, Illinois styling. Available in round, square, or mixed sets.</p>
 
         <div class="price-grid" aria-label="Pricing options">
           <div class="price-card">
@@ -346,14 +366,15 @@
         </div>
 
         <p><strong>Shipping and handling:</strong> added to the order total based on quantity and destination.</p>
+        <div class="order-note"><strong>When ordering, please choose:</strong> round, square, or a combination of both. For a mixed set, include how many round and how many square coasters you want.</div>
         <ul class="details">
-          <li>Email <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">sales@flyingbindustries.com</a> to order.</li>
-          <li>Include the quantity you want and your shipping address.</li>
+          <li>Email <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%20/%20number%20of%20coasters%3A%0D%0AOrder%20option%3A%20Single%20coaster%28s%29%20/%20Set%28s%29%20of%204%0D%0ACoaster%20shape%20choice%20REQUIRED%3A%20Round%20/%20Square%20/%20Combination%20of%20both%0D%0AIf%20combination%2C%20please%20list%20how%20many%20round%20and%20how%20many%20square%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">sales@flyingbindustries.com</a> to order.</li>
+          <li>Include the quantity, your coaster shape choice, and your shipping address.</li>
           <li>Custom Cottonwood items are available by request.</li>
         </ul>
 
         <div class="button-row">
-          <a class="btn btn-primary" href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Order by Email</a>
+          <a class="btn btn-primary" href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%20/%20number%20of%20coasters%3A%0D%0AOrder%20option%3A%20Single%20coaster%28s%29%20/%20Set%28s%29%20of%204%0D%0ACoaster%20shape%20choice%20REQUIRED%3A%20Round%20/%20Square%20/%20Combination%20of%20both%0D%0AIf%20combination%2C%20please%20list%20how%20many%20round%20and%20how%20many%20square%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Order by Email</a>
           <a class="btn btn-secondary" href="https://flyingbindustries.com/">See Custom Order Options</a>
         </div>
       </div>
@@ -369,7 +390,7 @@
   </main>
 
   <footer>
-    <p>Flying B Industries · Cottonwood Hunting Camp custom items · <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">sales@flyingbindustries.com</a></p>
+    <p>Flying B Industries · Cottonwood Hunting Camp custom items · <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%20/%20number%20of%20coasters%3A%0D%0AOrder%20option%3A%20Single%20coaster%28s%29%20/%20Set%28s%29%20of%204%0D%0ACoaster%20shape%20choice%20REQUIRED%3A%20Round%20/%20Square%20/%20Combination%20of%20both%0D%0AIf%20combination%2C%20please%20list%20how%20many%20round%20and%20how%20many%20square%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">sales@flyingbindustries.com</a></p>
   </footer>
 </body>
 </html>

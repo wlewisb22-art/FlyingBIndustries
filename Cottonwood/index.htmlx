@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cottonwood Hunting Camp Greenfield, Illinois | Flying B Industries</title>
+  <meta name="description" content="Cottonwood Hunting Camp Greenfield, Illinois custom coaster items by Flying B Industries. Order 2026 coasters individually or as a set, plus custom Cottonwood items." />
+  <style>
+    :root {
+      --bg: #11100d;
+      --panel: #1b1813;
+      --panel-2: #252016;
+      --text: #f7f0dd;
+      --muted: #d7c9a9;
+      --accent: #d8a343;
+      --accent-2: #f4d083;
+      --border: rgba(244, 208, 131, .28);
+      --shadow: 0 20px 60px rgba(0,0,0,.38);
+      --radius: 22px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(216, 163, 67, .18), transparent 34rem),
+        linear-gradient(180deg, #17140f 0%, var(--bg) 62%, #0b0a08 100%);
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+
+    .topbar {
+      background: #070706;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--accent-2);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 58px 20px 34px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(300px, .95fr);
+      gap: 34px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--accent-2);
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      font-size: 13px;
+      font-weight: 700;
+      margin: 0 0 10px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 72px);
+      line-height: .98;
+      margin: 0 0 18px;
+      letter-spacing: -.04em;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: clamp(18px, 2vw, 22px);
+      max-width: 680px;
+      margin: 0 0 26px;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      text-decoration: none;
+      border: 1px solid var(--border);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #15110a;
+      border-color: transparent;
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,.05);
+      color: var(--text);
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: calc(var(--radius) - 8px);
+      border: 1px solid rgba(255,255,255,.1);
+    }
+
+    main { max-width: var(--max); margin: 0 auto; padding: 0 20px 64px; }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 24px 0 18px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.05;
+      margin: 0;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin: 0;
+      max-width: 440px;
+    }
+
+    .product {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(320px, 1.1fr);
+      gap: 24px;
+      background: rgba(255,255,255,.045);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .gallery figure { margin: 0; }
+
+    .gallery img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 1 / 1;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: #0d0c0a;
+    }
+
+    .product-info {
+      background: linear-gradient(180deg, var(--panel), var(--panel-2));
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 18px;
+      padding: 24px;
+    }
+
+    .product-info h3 {
+      font-size: clamp(26px, 3.2vw, 38px);
+      margin: 0 0 10px;
+      line-height: 1.1;
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .price-card {
+      background: rgba(0,0,0,.24);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .price-card strong {
+      display: block;
+      font-size: 30px;
+      color: var(--accent-2);
+      line-height: 1;
+      margin-bottom: 7px;
+    }
+
+    .muted { color: var(--muted); }
+
+    .details {
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    .details li { margin: 6px 0; }
+
+    .custom-box {
+      margin-top: 26px;
+      background: linear-gradient(135deg, rgba(216, 163, 67, .18), rgba(255,255,255,.04));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .custom-box h2 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 38px); }
+    .custom-box p { margin: 0; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      padding: 24px 20px 36px;
+      text-align: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero,
+      .product,
+      .custom-box { grid-template-columns: 1fr; }
+
+      .section-heading { align-items: start; flex-direction: column; }
+      .price-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .gallery { grid-template-columns: 1fr; }
+      .hero { padding-top: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="https://flyingbindustries.com/">Flying B Industries</a>
+      <div class="nav-links">
+        <a href="https://flyingbindustries.com/">Home</a>
+        <a href="https://flyingbindustries.com/#examples">Examples</a>
+        <a href="https://flyingbindustries.com/#faq">FAQ</a>
+        <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Email to Order</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Greenfield, Illinois</p>
+      <h1>Cottonwood Hunting Camp</h1>
+      <p class="lead">Limited-run Cottonwood Hunting Camp items made by Flying B Industries. Start with the 2026 coaster design, or request a custom Cottonwood item made for your camp, family, group, or event.</p>
+      <div class="button-row">
+        <a class="btn btn-primary" href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Email to Order</a>
+        <a class="btn btn-secondary" href="https://flyingbindustries.com/">Custom Orders / Main Page</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="Images/Cottonwood2026Square.jpeg" alt="2026 Cottonwood Hunting Camp rectangular coaster" />
+    </div>
+  </section>
+
+  <main>
+    <div class="section-heading">
+      <h2>Items for Sale</h2>
+      <p>Ordering is handled by email so quantities, shipping, pickup, and custom requests can be confirmed before production.</p>
+    </div>
+
+    <article class="product">
+      <div class="gallery" aria-label="2026 Cottonwood Hunting Camp coaster photos">
+        <figure>
+          <img src="Images/Cottonwood2026Square.jpeg" alt="Rectangular 2026 Cottonwood Hunting Camp coaster" />
+        </figure>
+        <figure>
+          <img src="Images/Cottonwood2026Round.jpeg" alt="Round 2026 Cottonwood Hunting Camp coaster" />
+        </figure>
+      </div>
+
+      <div class="product-info">
+        <p class="eyebrow">New for 2026</p>
+        <h3>2026 Cottonwood Hunting Camp Coaster</h3>
+        <p class="muted">A custom Cottonwood Hunting Camp coaster featuring the 2026 design with deer, bow-hunting artwork, camp scenery, GF paw detail, and Greenfield, Illinois styling.</p>
+
+        <div class="price-grid" aria-label="Pricing options">
+          <div class="price-card">
+            <strong>$5</strong>
+            <span>Single coaster</span>
+          </div>
+          <div class="price-card">
+            <strong>$20</strong>
+            <span>Set of 4 coasters</span>
+          </div>
+        </div>
+
+        <p><strong>Shipping and handling:</strong> added to the order total based on quantity and destination.</p>
+        <ul class="details">
+          <li>Email <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">sales@flyingbindustries.com</a> to order.</li>
+          <li>Include the quantity you want and your shipping address.</li>
+          <li>Custom Cottonwood items are available by request.</li>
+        </ul>
+
+        <div class="button-row">
+          <a class="btn btn-primary" href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">Order by Email</a>
+          <a class="btn btn-secondary" href="https://flyingbindustries.com/">See Custom Order Options</a>
+        </div>
+      </div>
+    </article>
+
+    <section class="custom-box">
+      <div>
+        <h2>Need a custom Cottonwood item?</h2>
+        <p>Flying B Industries can make other custom items such as coasters, decals, gifts, drinkware, signs, golf balls, leather patches, and 3D printed pieces. Send the idea, quantity, size, deadline, and any artwork or photos you want used.</p>
+      </div>
+      <a class="btn btn-primary" href="https://flyingbindustries.com/">Go to Main Page</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Flying B Industries · Cottonwood Hunting Camp custom items · <a href="mailto:sales@flyingbindustries.com?subject=Cottonwood%20Hunting%20Camp%20Order%20Inquiry&body=Hello%20Flying%20B%20Industries%2C%0D%0A%0D%0AI%20would%20like%20to%20order%20Cottonwood%20Hunting%20Camp%20items.%0D%0A%0D%0AItem%3A%202026%20Cottonwood%20Hunting%20Camp%20Coaster%0D%0AQuantity%3A%0D%0AShipping%20address%3A%0D%0ACustom%20request%3A%0D%0A%0D%0AThank%20you%2C">sales@flyingbindustries.com</a></p>
+  </footer>
+</body>
+</html>
