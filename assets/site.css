@@ -297,3 +297,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .visual-strip.patch { background: linear-gradient(135deg, rgba(92,58,33,.95), rgba(184,107,53,.8)), repeating-linear-gradient(0deg, transparent, transparent 10px, rgba(255,255,255,.06) 11px); }
 .visual-strip.patch:before { background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fffaf1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h14v10c0 3-3.5 5.5-7 6.5C8.5 19.5 5 17 5 14z'/%3E%3Cpath d='M8 7h8v6.5c0 1.6-1.8 3-4 3.7-2.2-.7-4-2.1-4-3.7z' stroke-dasharray='1.5 1.5'/%3E%3C/svg%3E"); }
 .media-row h2 { font-size: clamp(28px, 3.4vw, 42px); margin-top: 6px; }
+
+/* Photo frames: the frame sets the shape and the photo fills it, cropped, never stretched.
+   Uses the padding-top ratio method so every Safari version on iPhone gets the same result. */
+.card picture, .work-item picture, .photo-grid picture { display: block; position: relative; overflow: hidden; height: 0; background: var(--cream-deep); border: 1px solid var(--line); }
+.card picture { padding-top: 75%; border-radius: 14px; margin-bottom: 18px; }
+.work-item picture, .photo-grid picture { padding-top: 100%; border-radius: 16px; }
+.card picture img, .work-item picture img, .photo-grid picture img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-width: none; aspect-ratio: auto; object-fit: cover; object-position: center; margin: 0; border: 0; border-radius: 0; }
+.media-figure picture { display: block; }
+.media-figure img { max-width: 100%; height: auto; aspect-ratio: auto; }
