@@ -313,3 +313,5 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .work-item.wide picture, .photo-grid .wide picture { padding-top: calc(50% - 9px); }
 @media (max-width: 560px) { .work-gallery .wide { grid-column: auto; } .work-item.wide picture { padding-top: 50%; } }
 @media (max-width: 480px) { .photo-grid .wide picture { padding-top: calc(50% - 6px); } }
+.photo-grid .pano { grid-column: 1 / -1; }
+.photo-grid .pano picture { padding-top: 28%; }
