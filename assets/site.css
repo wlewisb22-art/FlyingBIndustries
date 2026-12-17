@@ -324,3 +324,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 @media (max-width: 940px) { .grid-3 > .product-card:last-child:nth-child(3n+1) { grid-column: auto; } .grid-3 > .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (max-width: 620px) { .grid-3 > .product-card:last-child { grid-column: auto; } }
 .photo-grid.pair { grid-template-columns: repeat(2, 1fr); max-width: 760px; }
+/* Hero photo strip */
+.hero-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin-top: 44px; }
+.hero-tile { position: relative; display: block; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 10px 26px rgba(28,42,78,.12); text-decoration: none; }
+.hero-tile picture { display: block; position: relative; height: 0; padding-top: 100%; background: var(--cream-deep); }
+.hero-tile img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: transform .35s ease; }
+.hero-tile:hover img { transform: scale(1.04); }
+.hero-tile span { position: absolute; left: 10px; bottom: 10px; padding: 5px 10px; border-radius: 999px; background: rgba(28,42,78,.86); color: #f6f1e6; font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+@media (max-width: 940px) { .hero-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .hero-strip { gap: 10px; margin-top: 32px; } .hero-tile { border-radius: 14px; } .hero-tile span { left: 6px; bottom: 6px; font-size: 11px; padding: 4px 8px; } }
+/* On one-column layouts, show the work photos right under the buttons */
+@media (max-width: 940px) {
+  .hero { display: flex; flex-direction: column; }
+  .hero-grid { display: contents; }
+  .hero-grid > div, .hero-grid > .hero-card { width: min(1140px, calc(100% - 40px)); margin-inline: auto; }
+  .hero-grid > div { order: 1; }
+  .hero-strip { order: 2; margin-top: 30px; }
+  .hero-grid > .hero-card { order: 3; margin-top: 36px; }
+}
+@media (max-width: 620px) { .hero-grid > div, .hero-grid > .hero-card { width: min(100% - 28px, 1140px); } }
