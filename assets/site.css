@@ -315,3 +315,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 @media (max-width: 480px) { .photo-grid .wide picture { padding-top: calc(50% - 6px); } }
 .photo-grid .pano { grid-column: 1 / -1; }
 .photo-grid .pano picture { padding-top: 28%; }
+
+/* Cerakote service */
+.visual-strip.cerakote { background: linear-gradient(135deg, rgba(17,25,47,.95), rgba(92,60,140,.78)), repeating-linear-gradient(135deg, rgba(255,255,255,.07) 0 6px, transparent 6px 14px); }
+.visual-strip.cerakote:before { background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fffaf1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9h9v5H4z'/%3E%3Cpath d='M13 10.5h4'/%3E%3Cpath d='M7 14v6h3l1-6'/%3E%3Cpath d='M19 8.5v.01M21 10.5v.01M19 12.5v.01M21 6.5v.01M21 14.5v.01'/%3E%3C/svg%3E"); }
+/* A lone last service card spans the row instead of sitting by itself */
+.grid-3 > .product-card:last-child:nth-child(3n+1) { grid-column: 1 / -1; min-height: 0; }
+@media (max-width: 940px) { .grid-3 > .product-card:last-child:nth-child(3n+1) { grid-column: auto; } .grid-3 > .product-card:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (max-width: 620px) { .grid-3 > .product-card:last-child { grid-column: auto; } }
+.photo-grid.pair { grid-template-columns: repeat(2, 1fr); max-width: 760px; }
