@@ -20,7 +20,9 @@
 <link rel="canonical" href="https://flyingbindustries.com/quote.html" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <meta name="author" content="Flying B Industries" />
-<link rel="icon" type="image/png" href="officialFlyingBLogo.png" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -99,22 +101,22 @@
 </div>
 <div class="top-strip">
   <div class="container">
-    <span>Custom UV printing · laser engraving · waterproof decals · 3D printed items</span>
+    <span class="top-strip-tagline">Custom UV printing · laser engraving · waterproof decals · 3D printed items</span>
     <a href="mailto:orders@flyingbindustries.com">orders@flyingbindustries.com</a>
   </div>
 </div>
 <header class="site-header">
   <div class="container navbar">
     <a href="index.html" class="brand" aria-label="Flying B Industries home">
-      <span class="brand-fallback" aria-hidden="true"><img src="officialFlyingBLogo.png" alt="" onerror="this.remove();this.parentElement.textContent='B';"></span>
+      <span class="brand-fallback" aria-hidden="true"><img src="assets/logo-112.png" alt="" width="56" height="56" onerror="this.remove();this.parentElement.textContent='B';"></span>
       <span class="brand-text"><strong>Flying B Industries</strong><span>Your idea. Your item. Made custom.</span></span>
     </a>
-    <button class="mobile-toggle" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">Menu</button>
+    <button class="mobile-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation">Menu</button>
     <nav class="nav-menu" id="primary-navigation" aria-label="Primary navigation">
       <a href="index.html">Home</a>
       
 <div class="dropdown">
-  <a href="index.html#services" class="dropdown-toggle">Services ▾</a>
+  <a href="index.html#services" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Services <span aria-hidden="true">▾</span></a>
   <div class="dropdown-menu" aria-label="Service pages">
     <a href="uv-printing.html">UV Printing</a>
     <a href="laser-engraving.html">Laser Engraving</a>
@@ -155,7 +157,7 @@
   <div class="container grid-2">
     <form class="quote-panel" onsubmit="buildQuoteEmail(event)">
       <h2>Quote builder</h2>
-      <p class="small-note">This opens your email app with the details filled in. Attach artwork before sending.</p>
+      <p class="small-note">Fill in what you know and press the button. Your email app opens with the details filled in, so you can attach artwork and send. Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
       <label for="projectType">Project type</label>
       <select id="projectType" name="projectType">
         <option>Not sure — recommend the best method</option>
@@ -168,10 +170,10 @@
         <option>Leather hat patches</option>
         <option>Other custom project</option>
       </select>
-      <label for="item">Item or material</label>
-      <input id="item" name="item" placeholder="Example: 20 oz black tumblers, leather hat patches, cooler decal, golf balls" />
+      <label for="item">Item or material <span class="req" aria-hidden="true">*</span></label>
+      <input id="item" name="item" required placeholder="Example: 20 oz black tumblers, leather hat patches, cooler decal, golf balls" />
       <label for="quantity">Quantity</label>
-      <input id="quantity" name="quantity" placeholder="Example: 1, 12, 24, 100" />
+      <input id="quantity" name="quantity" inputmode="numeric" placeholder="Example: 1, 12, 24, 100" />
       <label for="size">Approximate size / print area</label>
       <input id="size" name="size" placeholder="Example: 3 in x 3 in, 79mm x 20mm, full tumbler wrap, unknown" />
       <label for="environment">Indoor or outdoor use</label>
@@ -182,16 +184,23 @@
       <input id="finish" name="finish" placeholder="Example: full color, black engraving, gold look, waterproof decal" />
       <label for="deadline">Needed by</label>
       <input id="deadline" name="deadline" placeholder="Date or no rush" />
-      <label for="name">Name</label><input id="name" name="name" />
-      <label for="phone">Phone</label><input id="phone" name="phone" />
-      <label for="shipping">Shipping address or city/state</label><input id="shipping" name="shipping" />
+      <label for="name">Name <span class="req" aria-hidden="true">*</span></label><input id="name" name="name" autocomplete="name" required />
+      <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" />
+      <label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" />
+      <label for="shipping">Shipping address or city/state</label><input id="shipping" name="shipping" autocomplete="street-address" />
       <label for="notes">Notes</label><textarea id="notes" name="notes" placeholder="Anything else we should know?"></textarea>
       <div class="quote-actions"><button class="btn btn-primary" type="submit">Open Email Request →</button><a class="btn btn-secondary" href="mailto:orders@flyingbindustries.com">Email Directly</a></div>
+      <div class="quote-result" id="quote-result" tabindex="-1" hidden>
+        <h3>Almost done: send it from your email</h3>
+        <p class="small-note">Your email app should have opened with this request. If nothing opened, copy the request below and email it to <a href="mailto:orders@flyingbindustries.com">orders@flyingbindustries.com</a>. Remember to attach your artwork or photos.</p>
+        <pre id="quote-result-text" class="quote-pre"></pre>
+        <button class="btn btn-secondary" type="button" onclick="copyQuoteText(this, 'quote-result-text')">Copy Request</button>
+      </div>
     </form>
     <aside class="quote-panel">
       <h2>Manual email template</h2>
       <p class="small-note">Copy this into an email if the form does not open your email app.</p>
-      <pre id="quote-template" style="white-space:pre-wrap;background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:18px;overflow:auto;max-height:520px">Hi Flying B Industries,
+      <pre id="quote-template" class="quote-pre">Hi Flying B Industries,
 
 I&#x27;d like a quote for a custom project.
 
@@ -209,6 +218,7 @@ Artwork notes:
 
 ===== CONTACT =====
 Name:
+Email:
 Phone:
 Shipping address or city/state:
 
